@@ -16,7 +16,7 @@
 - 🔗 **Hệ thống Quản trị OmniChat:** [https://goldenchat-vibecoding.vercel.app](https://goldenchat-vibecoding.vercel.app)
 - 💬 **Web Chat Widget Khách hàng:** [https://goldenchat-vibecoding.vercel.app/widget](https://goldenchat-vibecoding.vercel.app/widget)
 - 📱 **Facebook Messenger Fanpage Live:** [https://m.me/omnichattest](https://m.me/omnichattest) *(Page: omnichattest — Kết nối & Đồng bộ 2 chiều với Hộp thư)*
-- 🎬 **Kịch bản Quay Video Demo (1p50s):** [`KICH_BAN_QUAY_VIDEO.md`](./KICH_BAN_QUAY_VIDEO.md)
+- 🎬 **Kịch bản Quay Video Demo (1p50s):** [`docs/video-demo-script.md`](./docs/video-demo-script.md)
 - 📑 **Minh chứng Ứng dụng AI:** [`minh-chung-ung-dung-ai.md`](./docs/minh-chung-ung-dung-ai.md)
 - 📱 **Trung tâm Cài đặt Ứng dụng (PWA đa nền tảng):** [https://goldenchat-vibecoding.vercel.app/download](https://goldenchat-vibecoding.vercel.app/download)
 - ⚙️ **Webhook Botcake tiếp nhận FB & Zalo:** `https://goldenchat-vibecoding.vercel.app/api/webhook/botcake`

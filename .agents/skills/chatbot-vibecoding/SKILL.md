@@ -21,6 +21,13 @@ description: >-
 
 ## 📌 THÔNG TIN DỰ ÁN & TIẾN ĐỘ THỰC TẾ
 
+### Dọn dẹp thư mục dự án & tối ưu dung lượng — 06/12/2026 (Chinh)
+
+- **Đã rà soát và xóa bỏ 15 tệp không dùng hoặc trùng lặp (~3.1 MB working tree):**
+  - **Tài nguyên tĩnh dư thừa trong `public/`:** `public/logo-doc-full.png`, `public/app-icon.png`, `public/logo-ngang-full.png`, 5 ảnh cũ trong `public/screenshots/mobile-*.png`, và bản trùng SHA-256 `public/Bo_Tri_Thuc_FAQ_Golden_Palace_Nam_Dinh.xlsx` (giữ bản chuẩn trong `knowledge-base/`).
+  - **Tài liệu trùng lặp / lỗi thời trong `docs/` và `knowledge-base/`:** `docs/minh-chung-ung-dung-ai-chi-tiet.md` (đã có `docs/minh-chung-ung-dung-ai.md`), 3 báo cáo rà soát cũ ngày 07/11 (`project-audit-2026-11-07.md`, `competition-execution-plan-2026-11-07.md`, `full-retest-2026-11-07.md`), `knowledge-base/BANG-GIA-DICH-VU-BO-SUNG.md` (đã gộp đủ trong `BO-TRI-THUC-CHATBOT-AI-GOLDEN-PALACE.md`), và `knowledge-base/HUONG-DAN.md` (lỗi thời).
+- **Sửa liên kết hỏng & nén kho Git:** Cập nhật liên kết kịch bản video trong `README.md` trỏ về `./docs/video-demo-script.md` và chạy `git gc --aggressive --prune=now` để nén các loose objects trong `.git` mà không làm thay đổi lịch sử commit.
+
 ### Hoàn thành Trọn vẹn Mục 04: Minh chứng AI & Bảng Kiểm thử Thực tế (Bảng B) — 09/11/2026 (Chinh)
 
 - **Đáp ứng 100% Yêu cầu BTC Bảng B (Kinh tế) Đề 04:**
@@ -226,7 +233,7 @@ description: >-
 
 ### Kiểm thử toàn hệ thống mới nhất — 07/11/2026, khoảng 22:00 (Hiền)
 
-- Đối chiếu `origin/main` tại e33d8bd và production; xem [báo cáo kiểm thử lại](../../../docs/full-retest-2026-11-07.md). Build 20/20 trang, 59/59 unit/API/SQL đạt; Chromium toàn bộ 18/29 đạt (11 không đạt), WebKit mobile 5/5 đạt. Có test kỳ vọng cũ 60 phút và fixture chưa cách ly cloud mới; không diễn giải toàn bộ 11 ca là lỗi sản phẩm độc lập.
+- Đối chiếu `origin/main` tại e33d8bd và production; xem báo cáo kiểm thử lại ngày 07/11/2026 *(đã dọn dẹp file doc ngày 06/12/2026)*. Build 20/20 trang, 59/59 unit/API/SQL đạt; Chromium toàn bộ 18/29 đạt (11 không đạt), WebKit mobile 5/5 đạt. Có test kỳ vọng cũ 60 phút và fixture chưa cách ly cloud mới; không diễn giải toàn bộ 11 ca là lỗi sản phẩm độc lập.
 - Các lỗi đã tái hiện riêng: API sync đọc snapshot không cần đăng nhập; Inbox vẫn mở và CRM tự tạo phiên nhân viên; dọn demo làm mất bản ghi mới trong kho hỗn hợp; merge cloud không truyền xóa; Simulator xác nhận 31/11 và 14:00; giảm 30% kèm 40 mâm bị nhánh sức chứa bắt; lỗi draft 503 thay bản nháp nhân viên bằng FAQ. Cloud hiện dùng global process + `/tmp`, chưa phải kho bền vững. Cấu hình vẫn báo lưu thành công khi không có DB; tỷ lệ AI 82% còn hardcode và thiếu nhãn minh họa.
 - Production CRM/AI draft vẫn báo demo. Facebook có bằng chứng hai câu Messenger ở lượt trước; lượt này kiểm tra lại API, chưa gửi lại Messenger hoặc nghiệm thu Facebook→Inbox/CRM. Zalo, Telegram thật, AI provider, Supabase cloud, PWA và bàn phím/âm thanh trên điện thoại thật chưa được xác minh trong lượt này.
 - Kết luận hiện tại: có đủ nhiều tính năng trình diễn nhưng **chưa nghiệm thu toàn hệ thống, chưa sẵn sàng dữ liệu khách thật**. Ưu tiên quyền truy cập, bảo toàn/xóa dữ liệu, lịch hợp lệ và kiểm thử hồi quy; Chinh chốt FAQ/giờ, kênh thật và hồ sơ nộp. Mốc này chỉ cập nhật báo cáo, chưa sửa các lỗi trên; trạng thái này được ưu tiên hơn các tuyên bố “100%” ở nhật ký cũ.
@@ -256,7 +263,7 @@ description: >-
 
 ### Rà soát tổng thể trước khi nộp — 07/11/2026
 
-- [Báo cáo, bằng chứng và danh sách ưu tiên](../../../docs/project-audit-2026-11-07.md). PR #1 và #2 đã merge; Vercel báo thành công cho main e51d386. Các trang chính trả 200; CRM và Soạn nháp AI trả chế độ demo, webhook trả ready. Build 20/20 trang tĩnh, 49/49 test logic/API/SQL và 29/29 ca Playwright Chrome trên nhánh Hiền sau tích hợp main đạt.
+- Báo cáo, bằng chứng và danh sách ưu tiên ngày 07/11/2026 *(đã dọn dẹp file doc ngày 06/12/2026)*. PR #1 và #2 đã merge; Vercel báo thành công cho main e51d386. Các trang chính trả 200; CRM và Soạn nháp AI trả chế độ demo, webhook trả ready. Build 20/20 trang tĩnh, 49/49 test logic/API/SQL và 29/29 ca Playwright Chrome trên nhánh Hiền sau tích hợp main đạt.
 - Ưu tiên trước khi nộp: mời đặt lịch ngay khi bot không trả lời được, thống nhất cách nói về khung giờ xem sảnh, ghi rõ chế độ AI mô phỏng, kiểm tra luồng Widget → CRM trên trình duyệt sạch và điện thoại thật. Source ZIP sạch, video ≤2 phút, minh chứng AI và bảng kiểm thử vẫn cần chốt. Bảng B cho phép mô phỏng minh bạch và lưu lịch trong trình duyệt.
 - Facebook Messenger còn vướng quyền Page tại Pancake/Botcake; chưa xác minh Zalo, Telegram, Supabase cloud hoặc Gemini/9Router thật. Chỉ bật với dữ liệu thật sau khi bảo vệ webhook, xử lý lỗi ghi DB và có phân quyền phía máy chủ.
 - Hạn chính thức theo [BTC](https://vibecoding.info.vn/bai-viet/yeu-cau-dau-ra-va-huong-dan-nop-bai-vibe-coding-2026): 23:59 ngày 09/11/2026 (giờ Việt Nam).
@@ -265,7 +272,7 @@ description: >-
 
 ### Kế hoạch chốt bài thi sau rà soát lần hai — 07/11/2026
 
-- [Kế hoạch, phân công đề xuất và cổng nghiệm thu](../../../docs/competition-execution-plan-2026-11-07.md). Đối chiếu main từ 602f84b đến a8190f1 và production. Có đồng bộ Widget → Inbox bằng localStorage, cần nghiệm thu với lịch mới. Trong hồ sơ trình duyệt thử, mở Inbox làm mất lịch tổng hợp khi kho có ID mẫu. Simulator báo đủ điều kiện cho 31/11, bỏ qua ý giảm 30% khi có 40 mâm và chưa mời đặt lịch ngay khi ngoài phạm vi.
+- Kế hoạch, phân công đề xuất và cổng nghiệm thu ngày 07/11/2026 *(đã dọn dẹp file doc ngày 06/12/2026)*. Đối chiếu main từ 602f84b đến a8190f1 và production. Có đồng bộ Widget → Inbox bằng localStorage, cần nghiệm thu với lịch mới. Trong hồ sơ trình duyệt thử, mở Inbox làm mất lịch tổng hợp khi kho có ID mẫu. Simulator báo đủ điều kiện cho 31/11, bỏ qua ý giảm 30% khi có 40 mâm và chưa mời đặt lịch ngay khi ngoài phạm vi.
 - Ưu tiên bảo toàn lịch qua các màn hình, thống nhất tri thức Golden Palace, sửa lời mời và kiểm tra lịch trước khi xác nhận, ghi rõ mô phỏng và chốt hồ sơ. Đề xuất Chinh phụ trách dữ kiện, chính sách, README và nộp. Hiền phụ trách luồng Widget/CRM và nghiệm thu. Phân công chờ hai người thống nhất. Mục tiêu nội bộ chốt hồ sơ 08/11. Hạn BTC 23:59 ngày 09/11, giờ Việt Nam.
 - Mốc này ghi nhận rà soát và kế hoạch. Các lỗi nêu trên đang chờ xử lý.
 
